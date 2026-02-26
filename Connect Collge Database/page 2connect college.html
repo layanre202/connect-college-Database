@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connect College</title>
+  <link rel="stylesheet" href="style for CC.css">
+</head>
+
+<body>
+
+ 
+  <header>
+    <div class="logo">
+      <img src="https://t4.ftcdn.net/jpg/05/97/66/69/360_F_597666984_Z2dObgCSqWD06pLbA4IzIR1XN60P95DW.jpg" alt="Logo">
+    </div>
+    <h2>Connect College</h2>
+    
+      
+  <button class="logout-btn" onclick="window.location.href='Connect College2.html'">Logout</button>
+
+  </header>
+
+  
+  <main class="hero">
+    <h2>information table<h2>
+	
+	<div class="information table">
+    <form id="infoForm" method="get" onsubmit="return false">
+    <select id="tableSelect">
+    <option value="students">Students Information</option>
+     <option value="teachers">Teachers Information</option>
+     </select>
+       </form>
+	 </div>
+
+
+
+<iframe id="infoFrame"
+        src="Php for cc web.php?type=student"
+        style="width:100% ; max-widt:900px; height:420px; border:px soild #00003; border-radius:8px; background:#fff;margin-top:15px;">
+             </iframe>
+
+
+
+
+</body>
+ </main>
+ 
+  
+  <footer>
+   <p>&copy; 2025 Connect College. All Rights Reserved.</p>
+  </footer>
+
+
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connect College</title>
+  <link rel="stylesheet" href="styleforCC.css">
+</head>
+
+<body>
+
+ 
+  <header>
+    <div class="logo">
+      <img src="https://t4.ftcdn.net/jpg/05/97/66/69/360_F_597666984_Z2dObgCSqWD06pLbA4IzIR1XN60P95DW.jpg" alt="Logo">
+    </div>
+    <h2>Connect College</h2>
+    
+      
+  <button class="logout-btn" onclick="window.location.href='page1 CC web.html'">Logout</button>
+
+  </header>
+
+  
+  <main class="hero">
+    <h2>information table<h2>
+	
+	<div class="information table">
+    <form id="infoForm" method="get" onsubmit="return false">
+    <select id="tableSelect">
+    <option value="students">Students Information</option>
+     <option value="teachers">Teachers Information</option>
+     </select>
+       </form>
+	 </div>
+
+
+
+<iframe id="infoFrame"
+src="tryphpcc.php?type=students"
+style="width:100%; max-width:900px; height:420px; border:2px solid #000033; border-radius:8px; background:#fff; margin-top:15px;">
+</iframe>
+</div>
+</div>
+
+
+
+<script>
+const sel = document.getElementById('tableSelect');
+const frame = document.getElementById('infoFrame');
+sel.addEventListener('change', function () {
+const t = this.value === 'teachers' ? 'teachers' : 'students';
+frame.src = 'tryphpcc.php?type=' + t;
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+ </main>
+ 
+  
+  <footer>
+   <p>&copy; 2025 Connect College. All Rights Reserved.</p>
+  </footer>
+
+
+</html>
